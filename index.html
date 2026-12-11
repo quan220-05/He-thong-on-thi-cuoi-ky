@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark" data-course="sa">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nền Tảng Ôn Thi Đa Môn Học — KTPM • Mạng Máy Tính • CNPM (HCMUT)</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+    <div class="course-switcher">
+      <div class="course-switcher-label">
+        <span>🎓 Chọn Môn Ôn Tập (3 Môn)</span>
+      </div>
+      <div class="course-tab-list" id="course-switcher-list"></div>
+    </div>
+
+    <div class="brand">
+      <span class="brand-badge" id="brand-badge">HCMUT • Final Exam 60%</span>
+      <h1 id="brand-title">Software Architecture</h1>
+      <p id="brand-subtitle">GV: TS. Trương Thị Thái Minh • 361 Slides</p>
+    </div>
+
+    <nav class="nav-menu">
+      <button class="nav-btn active" data-view="dashboard">
+        <span class="nav-left"><span>🏠</span><span>Tổng quan &amp; Lộ trình</span></span>
+      </button>
+      <button class="nav-btn" data-view="theory">
+        <span class="nav-left"><span>📖</span><span id="nav-label-theory">Lý thuyết 6 Chương</span></span>
+        <span class="nav-pill" id="pill-theory">0/0</span>
+      </button>
+      <button class="nav-btn" data-view="flashcards">
+        <span class="nav-left"><span>🗂️</span><span>Flashcards 3D</span></span>
+        <span class="nav-pill" id="pill-fc">0/0</span>
+      </button>
+      <button class="nav-btn" data-view="mcq">
+        <span class="nav-left"><span>✅</span><span>Trắc nghiệm (MCQ)</span></span>
+        <span class="nav-pill" id="pill-mcq">0/0</span>
+      </button>
+      <button class="nav-btn" data-view="casestudy">
+        <span class="nav-left"><span>📝</span><span id="nav-label-cs">Tự luận &amp; Case Study</span></span>
+        <span class="nav-pill" id="pill-cs">0/0</span>
+      </button>
+      <button class="nav-btn" data-view="exam">
+        <span class="nav-left"><span>⏱️</span><span>Thi Thử Cuối Kỳ</span></span>
+      </button>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div style="display:flex;justify-content:space-between;font-weight:700;">
+        <span>Làm chủ môn này</span>
+        <span id="overall-pct" style="color:var(--primary);">0%</span>
+      </div>
+      <div class="mastery-bar-wrap">
+        <div class="mastery-bar-fill" id="overall-bar"></div>
+      </div>
+      <div style="margin-top:8px;color:var(--text-muted);font-size:0.75rem;">
+        Tiến độ từng môn lưu độc lập trên trình duyệt
+      </div>
+    </div>
+  </aside>
+
+  <!-- MAIN WRAPPER -->
+  <div class="main-wrap">
+    <header class="topbar">
+      <button class="mobile-toggle" id="mobile-menu-btn" aria-label="Menu">☰</button>
+      <button class="search-trigger" id="open-search-btn">
+        <span>🔍 Tìm nhanh khái niệm, công thức, câu hỏi trên 3 môn...</span>
+        <span class="kbd">Ctrl + K</span>
+      </button>
+      <div class="topbar-actions">
+        <button class="btn btn-sm" id="theme-btn">☀️ Light</button>
+      </div>
+    </header>
+
+    <main class="content" id="app-content"></main>
+  </div>
+
+  <!-- GLOBAL SEARCH MODAL -->
+  <div class="modal-backdrop" id="search-modal">
+    <div class="modal-box">
+      <div class="modal-search-head">
+        <span>🔍</span>
+        <input type="text" id="global-search-input" placeholder="Nhập từ khóa tìm kiếm..." />
+        <button class="btn btn-sm" id="search-scope-btn" title="Chuyển phạm vi tìm kiếm">Tất cả 3 môn</button>
+        <button class="btn btn-sm" id="close-search-btn">ESC</button>
+      </div>
+      <div class="modal-results" id="global-search-results"></div>
+    </div>
+  </div>
+
+  <!-- 1. Software Architecture Data -->
+  <script src="js/data-theory.js"></script>
+  <script src="js/data-flashcards.js"></script>
+  <script src="js/data-mcq.js"></script>
+  <script src="js/data-casestudy.js"></script>
+
+  <!-- 2. Computer Networks Data -->
+  <script src="js/cn-theory.js"></script>
+  <script src="js/cn-flashcards.js"></script>
+  <script src="js/cn-mcq.js"></script>
+  <script src="js/cn-casestudy.js"></script>
+
+  <!-- 3. Software Engineering (CO3001) Data -->
+  <script src="js/se-theory.js"></script>
+  <script src="js/se-flashcards.js"></script>
+  <script src="js/se-mcq.js"></script>
+  <script src="js/se-casestudy.js"></script>
+
+  <!-- 4. Multi-Course Registry & Application Logic -->
+  <script src="js/courses.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
