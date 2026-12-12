@@ -578,6 +578,70 @@ pre code {
   border-left-color: var(--success);
 }
 
+.callout-stat {
+  background: rgba(129, 140, 248, 0.12);
+  border-left-color: var(--accent);
+}
+
+/* STATISTICAL & EMPIRICAL BENCHMARK CARDS */
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+  gap: 12px;
+  margin: 14px 0 16px;
+}
+
+.stat-box {
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--primary);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 4px;
+}
+
+.stat-box .stat-num {
+  font-size: 1.28rem;
+  font-weight: 800;
+  color: var(--primary);
+  line-height: 1.25;
+  font-family: 'Cascadia Code', 'Segoe UI', sans-serif;
+}
+
+.stat-box .stat-label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.stat-box .stat-desc {
+  font-size: 0.8rem;
+  color: var(--text-soft);
+  line-height: 1.48;
+}
+
+.stat-box .stat-source {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  font-style: italic;
+  margin-top: 4px;
+  padding-top: 4px;
+  border-top: 1px dashed var(--border);
+}
+
+.formula-box {
+  background: var(--bg-input);
+  border: 1px solid var(--border-strong);
+  border-left: 4px solid var(--primary);
+  border-radius: var(--radius-sm);
+  padding: 11px 15px;
+  margin: 10px 0 14px;
+  font-size: 0.9rem;
+}
+
 /* TABLES */
 .table-wrap {
   overflow-x: auto;
